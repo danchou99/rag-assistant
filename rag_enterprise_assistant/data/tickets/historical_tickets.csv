@@ -1,0 +1,4 @@
+ticket_id,title,description,status,resolution
+INC-1001,Cannot access VPN,Getting error 412 when trying to connect to vpn.enterprise.com,resolved,Renewed user certificate.
+INC-1002,DB Query slow,The users API is taking 5 seconds to load.,open,
+INC-1003,Chair request,Can I get an ergonomic chair for my home office?,resolved,Approved $300 expense.

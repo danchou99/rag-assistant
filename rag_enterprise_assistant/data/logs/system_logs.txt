@@ -1,0 +1,4 @@
+[2024-03-22 10:15:00] ERROR [AuthService] Failed login attempt for user x@enterprise.com
+[2024-03-22 10:16:00] ERROR [AuthService] Failed login attempt for user x@enterprise.com
+[2024-03-22 10:17:00] WARN [AuthService] Account locked for user x@enterprise.com due to 5 failed attempts
+[2024-03-22 10:20:00] INFO [DBService] Auto-scaling read replica in US-East triggered.
